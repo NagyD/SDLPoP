@@ -4,7 +4,8 @@ An open-source port of Prince of Persia, based on the disassembly of the DOS ver
 
 ## Links
 
-* Forum board: https://forum.princed.org/viewforum.php?f=126
+* <s>Forum board: https://forum.princed.org/viewforum.php?f=126</s>
+	* Princed.org went down in 2025 August.
 * GitHub: https://github.com/NagyD/SDLPoP
 * Compiled versions: https://www.popot.org/get_the_games.php?game=SDLPoP
 
@@ -76,15 +77,16 @@ These are marked as such in the command-line and the keys sections below.
 
 ### Where can I download that disassembly?
 
-Here: https://forum.princed.org/viewtopic.php?f=68&t=3423
+<s>Here: https://forum.princed.org/viewtopic.php?f=68&t=3423</s>
+Princed.org is down. The disassemblies can be found here: https://github.com/NagyD/SDLPoP/issues/372
 
-* Scroll down to the newest zip files.
+* <s>Scroll down to the newest zip files.</s>
 * The exact version is PoP 1.0, i.e. `pop1_ida.zip` (but with features added from later versions).
 
 Sources which helped in making the disassembly:
 
 * Modifications to `prince.exe` (hex editing) topic in the PoPUW forum.
-  - That forum is down, you can find some saved posts here: https://forum.princed.org/viewtopic.php?f=73&t=661
+  - That forum is down, <s>you can find some saved posts here: https://forum.princed.org/viewtopic.php?f=73&t=661</s>
   - HTamas posted the dungeon wall drawing algorithm in C-style pseudocode here, along with many hex-edit hacks.
   - It was his work that prompted me to start the disassembly and later SDLPoP. Thank you!
 * PoP1 Technical Information by Mechner: https://www.popot.org/documentation.php?doc=OldDocuments
@@ -125,7 +127,7 @@ See their contents for license information.
 #### Compiled versions
 
 * You can find compiled versions for these three platforms here: https://www.popot.org/get_the_games.php?game=SDLPoP
-* Unofficial ports for other systems can be found here: https://forum.princed.org/viewtopic.php?f=126&t=4728. These were not made by the authors of SDLPoP.
+* <s>Unofficial ports for other systems can be found here: https://forum.princed.org/viewtopic.php?f=126&t=4728. These were not made by the authors of SDLPoP.</s>
 
 ### What command-line options are there?
 
@@ -276,7 +278,7 @@ Intended use of Shift+F9:
 * Then you try to do the trick, but you realize that you need to change the level slightly to make the trick work. So you edit the level.
 * But you can't use a (regular) quickload to get back to the saved position, because that would load the previous version of the level from the quicksave file.
 * In this situation, press Ctrl+A to load the new version of the level, then press Shift+F9 to load the quicksave onto this new level.
-* Motivation: https://forum.princed.org/viewtopic.php?p=32556#p32556
+* Motivation: <s>https://forum.princed.org/viewtopic.php?p=32556#p32556</s>
 
 #### Where is the music?
 
@@ -344,7 +346,7 @@ Beware, some mods (especially the harder ones) might rely on bugs that are fixed
 Furthermore, SDLPoP opens up new possibilities for mod making. For example:
 
 * Falcury released a mod, called "Secrets of the Citadel" that "has been designed to be played using a modified version of SDLPoP".
-* Description and download: https://forum.princed.org/viewtopic.php?f=73&t=3664
+* <s>Description and download: https://forum.princed.org/viewtopic.php?f=73&t=3664</s>
 * Alternate link: https://www.popot.org/custom_levels.php?mod=0000153
 
 ### Additional tiles
